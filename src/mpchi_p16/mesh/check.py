@@ -65,7 +65,7 @@ def check_mesh(mesh: Mesh, tol: float = 1e-10) -> MeshCheck:
         errors.append("Some cell pairs share more than one face.")
 
     # Geometry checks
-    if np.any(mesh.face_area_magntudes <= 0.0):
+    if np.any(mesh.face_area_magnitudes <= 0.0):
         errors.append("Some faces have zero area.")
     volumes = mesh.cell_volumes
     min_volume = float(volumes.min())
@@ -73,7 +73,7 @@ def check_mesh(mesh: Mesh, tol: float = 1e-10) -> MeshCheck:
         errors.append(f"Non-positive cell volume: {min_volume:g}.")
 
     # Closedness checks
-    sf, mag_sf = mesh.face_areas, mesh.face_area_magntudes
+    sf, mag_sf = mesh.face_areas, mesh.face_area_magnitudes
     net = np.zeros((mesh.n_cells, mesh.dim))
     np.add.at(net, mesh.owner, sf)
     np.subtract.at(net, neighbour, sf[internal])

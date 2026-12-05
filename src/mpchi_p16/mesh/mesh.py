@@ -277,7 +277,7 @@ class Mesh:
         return _frozen(normals * sign[:, np.newaxis])
 
     @functools.cached_property
-    def face_area_magntudes(self) -> FloatArray:
+    def face_area_magnitudes(self) -> FloatArray:
         """Face area magnitudes ``|Sf|``, shape ``(n_faces,)``."""
         return _frozen(np.linalg.norm(self.face_areas, axis=1))
 
