@@ -28,7 +28,7 @@ def graded_points(
     """
     if length <= 0.0:
         raise ValueError(f"length must be positive, got {length}.")
-    if n_cells <= 1:
+    if n_cells < 1:
         raise ValueError(f"n_cells must be positive, got {n_cells}.")
     if grading <= 0.0:
         raise ValueError(f"grading must be positive, got {grading}.")
@@ -63,7 +63,7 @@ def line_from_points(
 
     n = x.size - 1
     internal = np.arange(1, n)
-    faces = np.concatenate([internal, [0], [n - 1]])
+    faces = np.concatenate([internal, [0], [n]])
     owner = np.concatenate([internal - 1, [0], [n - 1]])
     neighbour = internal
     patches = (
