@@ -34,7 +34,6 @@ class MeshCheck:
         """Whether the mesh passed all checks."""
         return not self.errors
 
-    @property
     def raise_if_failed(self) -> None:
         """Raises :class:`MeshError` listing all failed checks."""
         if self.errors:
