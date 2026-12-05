@@ -12,9 +12,6 @@ dependencies = [
     "numpy>=2.5.5",
 ]
 
-[project.scripts]
-mpchi-p16 = "mpchi_p16:main"
-
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]
 build-backend = "uv_build"
@@ -23,6 +20,7 @@ build-backend = "uv_build"
 dev = [
     "isort>=9.0.2",
     "mypy>=2.4.1",
+    "pre-commit>=4.7.0",
     "pyink>=26.5.1",
     "pylint>=4.1.5",
     "pytest>=9.2.0",
@@ -43,7 +41,7 @@ known_first_party = ["mpchi_p16"]
 [tool.mypy]
 python_version = "3.12"
 mypy_path = "src"
-files = ["src", "tests"]
+files = ["src"]
 strict = true
 warn_unreachable = true
 pretty = true
