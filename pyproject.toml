@@ -1,7 +1,7 @@
 [project]
 name = "fvlines"
 version = "0.1.0"
-description = "A tiny library for the solution of the MPCHI project number 16."
+description = "A tiny library for solution of transiet diffusion."
 readme = "README.md"
 authors = [
     { name = "vecerniv", email = "vecerniv@vscht.cz" }
