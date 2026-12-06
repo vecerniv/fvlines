@@ -1,7 +1,10 @@
 [project]
 name = "fvlines"
 version = "0.1.0"
-description = "A tiny library for solution of transiet diffusion."
+description = "A tiny library for solution of transient diffusion."
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+keywords = ["finite volume", "cfd", "diffusion", "method of lines", "openfoam"]
 readme = "README.md"
 authors = [
     { name = "vecerniv", email = "vecerniv@vscht.cz" }
@@ -11,6 +14,10 @@ dependencies = [
     "numpy>=2.5.5",
     "scipy>=1.18.1",
 ]
+
+[project.urls]
+Repository = "https://github.com/vecerniv/fvlines"
+Issues = "https://github.com/vecerniv/fvlines/issues"
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]
