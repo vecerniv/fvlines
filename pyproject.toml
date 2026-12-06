@@ -1,5 +1,5 @@
 [project]
-name = "mpchi-p16"
+name = "fvlines"
 version = "0.1.0"
 description = "A tiny library for the solution of the MPCHI project number 16."
 readme = "README.md"
@@ -38,7 +38,7 @@ pyink-use-majority-quotes = false
 profile = "google"
 line_length = 80
 src_paths = ["src", "tests"]
-known_first_party = ["mpchi_p16"]
+known_first_party = ["fvlines"]
 
 [tool.mypy]
 python_version = "3.12"

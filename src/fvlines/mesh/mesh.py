@@ -22,9 +22,9 @@ import functools
 
 import numpy as np
 
-from mpchi_p16._types import FloatArray
-from mpchi_p16._types import IntArray
-from mpchi_p16.mesh.patch import Patch
+from fvlines._types import FloatArray
+from fvlines._types import IntArray
+from fvlines.mesh.patch import Patch
 
 
 def _frozen(array: np.ndarray) -> np.ndarray:

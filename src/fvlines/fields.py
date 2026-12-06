@@ -12,10 +12,10 @@ import types
 
 import numpy as np
 
-from mpchi_p16._types import FloatArray
-from mpchi_p16._types import IntArray
-from mpchi_p16.boundary import PatchField
-from mpchi_p16.mesh.mesh import Mesh
+from fvlines._types import FloatArray
+from fvlines._types import IntArray
+from fvlines.boundary import PatchField
+from fvlines.mesh.mesh import Mesh
 
 
 @dataclasses.dataclass(frozen=True, eq=False)

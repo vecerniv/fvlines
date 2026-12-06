@@ -7,9 +7,9 @@ All generators return meshes with internal faces in upper-triangular order
 import numpy as np
 from numpy.typing import ArrayLike
 
-from mpchi_p16._types import FloatArray
-from mpchi_p16.mesh.mesh import Mesh
-from mpchi_p16.mesh.patch import Patch
+from fvlines._types import FloatArray
+from fvlines.mesh.mesh import Mesh
+from fvlines.mesh.patch import Patch
 
 
 def graded_points(

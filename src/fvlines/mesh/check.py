@@ -4,7 +4,7 @@ import dataclasses
 
 import numpy as np
 
-from mpchi_p16.mesh.mesh import Mesh
+from fvlines.mesh.mesh import Mesh
 
 
 class MeshError(ValueError):

@@ -9,8 +9,8 @@ Boundary face arrays have length ``mesh.n_boundary_faces``.
 
 import numpy as np
 
-from mpchi_p16._types import FloatArray
-from mpchi_p16.mesh.mesh import Mesh
+from fvlines._types import FloatArray
+from fvlines.mesh.mesh import Mesh
 
 
 def _owner_and_neighbour_distances(mesh: Mesh) -> tuple[FloatArray, FloatArray]:

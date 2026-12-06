@@ -31,10 +31,10 @@ from numpy.typing import ArrayLike
 from scipy import integrate
 from scipy import sparse
 
-from mpchi_p16 import fvc
-from mpchi_p16._types import FloatArray
-from mpchi_p16.fields import BoundaryField
-from mpchi_p16.mesh.mesh import Mesh
+from fvlines import fvc
+from fvlines._types import FloatArray
+from fvlines.fields import BoundaryField
+from fvlines.mesh.mesh import Mesh
 
 type Diffusivity = Callable[[FloatArray], FloatArray]
 """Diffusivity as a function of the cell values, returning one value per

@@ -14,7 +14,7 @@ import dataclasses
 
 import numpy as np
 
-from mpchi_p16._types import FloatArray
+from fvlines._types import FloatArray
 
 
 class PatchField(abc.ABC):
